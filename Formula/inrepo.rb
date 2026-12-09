@@ -1,8 +1,8 @@
 class Inrepo < Formula
   desc "Vendor upstream git repositories into inrepo_modules from declarative config"
   homepage "https://github.com/inthhq/inrepo"
-  url "https://registry.npmjs.org/inrepo/-/inrepo-0.0.8.tgz"
-  sha256 "949874c2c760ece5a2fd5234ff0e11b715d82fb3ffc585dd1db9afec06a4ed18"
+  url "https://registry.npmjs.org/inrepo/-/inrepo-0.2.0.tgz"
+  sha256 "d6db9fe15e8183c5cfeca1426d0fbfc8fc0812be65fe3ae1a9f77269d4516046"
   license "MIT"
 
   depends_on "node"
